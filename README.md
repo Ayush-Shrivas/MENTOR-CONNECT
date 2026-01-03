@@ -411,7 +411,7 @@ CENTRIQA operates on a multi-faceted revenue model:
 <summary><h2>👥 Team</h2></summary>
 
 <div align="center">
-<h3>Team Sangarsh 2.O</h3>
+<h3>Unskilled Warriors</h3>
 
 <table>
   <tr>
